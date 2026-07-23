@@ -11,6 +11,12 @@
 
 ## Experience & Activities
 
+- **Upside Academy, 4th Cohort**
+  - **Token Exposure Map**
+    - Role: Team Lead
+    - Work: DeFi Risk Modeling, Token Dependency Graph, On-chain Data Pipeline, Monitoring Rules
+    - Projects: [upa4-lia](https://github.com/upa4-lia)
+
 - **Seoul Women's University, B.S. in Information Security**
   - **Smart Contract Ponzi Scheme Simulation**
     - Role: First Author
@@ -28,30 +34,24 @@
     - 🏆 1st Place, Lab Research Study — ASIACCS 2025 Travel Support
 
 - **Blockchain Valley, Development Team Member and PR Team Lead**
-  - **DAO Donation**
-    - Role: Smart Contract Developer, Education Session Speaker
-    - Work: DAO Token, Membership, Governance Voting, Donation Campaign, Hardhat Testing
-  - **PulseXplorer**
-    - Role: Frontend Developer
-    - Work: Target List, Vulnerability Report, Review Thread, Leaderboard, Project Vault
-    - 🏆 Finalist, 2024 XRPL Hackathon Seoul
-  - **WiggleWiggle**
-    - Role: Web3 Frontend Developer
-    - Work: Account Abstraction, ERC-6551, Character and Item UI, Tokenomics Review
-    - 🏆 2024 KOBAC LUDIUM Award
-  - **Cafe Algorand NFT**
-    - Role: Team Member
-    - Work: NFT-based Cafe Membership, Customer Benefits
-    - 🏆 2nd Place, Algorand Hackathon
   - **YamYamYam**
     - Role: Frontend Developer
     - Work: Wallet Connection, Contract Interaction, Product Demo
     - 🏆 Blockscout Track Award, ETH Bangkok
     - 🏆 Mantle Track Award, ETH Bangkok
     - 🏆 1st Place, Mantle Hackathon
-
-- **Upside Academy, 4th Cohort**
-  - **Token Exposure Map**
-    - Role: Team Lead
-    - Work: DeFi Risk Modeling, Token Dependency Graph, On-chain Data Pipeline, Monitoring Rules
-    - Projects: [upa4-lia](https://github.com/upa4-lia)
+  - **WiggleWiggle**
+    - Role: Web3 Frontend Developer
+    - Work: Account Abstraction, ERC-6551, Character and Item UI, Tokenomics Review
+    - 🏆 2024 KOBAC LUDIUM Award
+  - **PulseXplorer**
+    - Role: Frontend Developer
+    - Work: Target List, Vulnerability Report, Review Thread, Leaderboard, Project Vault
+    - 🏆 Finalist, 2024 XRPL Hackathon Seoul
+  - **Cafe Algorand NFT**
+    - Role: Team Member
+    - Work: NFT-based Cafe Membership, Customer Benefits
+    - 🏆 2nd Place, Algorand Hackathon
+  - **DAO Donation**
+    - Role: Smart Contract Developer, Education Session Speaker
+    - Work: DAO Token, Membership, Governance Voting, Donation Campaign, Hardhat Testing
